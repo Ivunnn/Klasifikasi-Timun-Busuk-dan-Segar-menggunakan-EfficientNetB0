@@ -1,0 +1,1 @@
+# Klasifikasi-Timun-Busuk-dan-Segar-menggunakan-EfficientNetB0
